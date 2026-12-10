@@ -1,0 +1,15 @@
+# Unity
+Library/
+Logs/
+Packages/
+ProjectSettings/
+Temp/
+UserSettings/
+
+# VSCode
+.vsconfig
+.vs/
+
+# Other
+*.csproj
+*.slnx
